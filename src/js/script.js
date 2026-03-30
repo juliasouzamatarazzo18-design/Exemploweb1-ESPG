@@ -59,3 +59,41 @@ console.log(valor1 > 10 && valor2 > 10);
 console.log(valor1 > 10 || valor2 > 10);
 console.log(valor1 == valor2);
 console.log(valor1 === valor2);
+
+
+/************************************************ 
+ * EXERCICIO1
+*************************************************/
+
+const p=20;
+const v=10;
+
+const precoFinal = p-v;
+console.log("O preço final com desconto é",precoFinal)
+
+
+/************************************************ 
+ * EXERCICIO2
+*************************************************/
+
+let a=20;
+let b=15;
+let comparar=(a === 20 && b >= 10)
+console.log("O resultado é: ", comparar);
+
+
+/************************************************ 
+ * EXERCICIO3
+*************************************************/
+
+const usuarioLogado=20;
+const tempoToken=10;
+
+const transacao=(usuarioLogado === 20 && tempoToken >= 10)
+console.log("transação Autorizada", transacao)
+
+
+
+
+
+
